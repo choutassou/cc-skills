@@ -38,8 +38,8 @@ agent-browserというスキルの初期ロードはとても時間かかる。�
 ## argument default values
 - OPER: `login`
 - PORT: `3000`
-- USER: `choutassou@gmail.com`
-- PWD: `_Yy24680`
+- USER: `xxxxxxxxxx`
+- PWD: `xxxxxxxxx`
 - URL: `localhost`
 
 ## OPER=loginの時の手順
